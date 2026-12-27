@@ -1,0 +1,24 @@
+{
+  "learning_rates": [
+    0.001,
+    0.0005
+  ],
+  "architectures": [
+    [
+      16,
+      8
+    ],
+    [
+      32,
+      16
+    ]
+  ],
+  "batch_sizes": [
+    32,
+    64
+  ],
+  "epochs_per_run": 20,
+  "number_of_runs": 8,
+  "selection_metric": "minimum best_validation_loss",
+  "test_period": "2025-01-01 to 2025-12-31 (not used during tuning)"
+}

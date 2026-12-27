@@ -1,0 +1,41 @@
+{
+  "experiment_name": "WildfireRiskPrediction_PyTorch",
+  "final_run_id": "b604a407c8fe4c1494ba4094485b298e",
+  "selected_tuning_run_id": "714f52893b2343e8aeacb4ea330dc74c",
+  "model_id": "m-a7001481e6284d6681a1ed9020f171d4",
+  "model_uri": "models:/m-a7001481e6284d6681a1ed9020f171d4",
+  "model_name": "final_model_native_pickle",
+  "selected_by": "minimum validation loss (2025 test data not used)",
+  "best_config": {
+    "learning_rate": 0.001,
+    "hidden1": 16,
+    "hidden2": 8,
+    "batch_size": 32,
+    "epochs": 20,
+    "optimizer": "Adam",
+    "loss_function": "weighted CrossEntropyLoss"
+  },
+  "best_validation_metrics": {
+    "loss": 0.5177079434277582,
+    "accuracy": 0.7504098360655738,
+    "precision": 0.6373913043478261,
+    "recall": 0.7924324324324324,
+    "f1": 0.7065060240963855,
+    "best_epoch": 11
+  },
+  "feature_columns": [
+    "grid_lat",
+    "grid_lon",
+    "temperature_2m_mean",
+    "temperature_2m_max",
+    "relative_humidity_2m_mean",
+    "wind_speed_10m_mean",
+    "wind_speed_10m_max",
+    "precipitation_sum",
+    "month",
+    "day_of_year"
+  ],
+  "previous_model_uri": "models:/m-3806ef8be2b14b418b1754ab3c46aeba",
+  "previous_model_id": "m-3806ef8be2b14b418b1754ab3c46aeba",
+  "serialization_format": "pickle"
+}

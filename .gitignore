@@ -1,0 +1,32 @@
+# Secrets and environments
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated raw data
+data/raw/*.csv
+
+# Generated processed data
+data/processed/*.csv
+
+# Model and experiment artifacts
+models/*.pt
+models/*.pth
+mlruns/
+mlartifacts/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+# MLflow SQLite database
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Log files
+*.log

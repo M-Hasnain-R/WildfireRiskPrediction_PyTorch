@@ -1,0 +1,20 @@
+{
+  "train_rows": 12180,
+  "validation_rows": 2440,
+  "test_rows": 7300,
+  "train_start": "2023-01-01",
+  "train_end": "2024-08-31",
+  "validation_start": "2024-09-01",
+  "validation_end": "2024-12-31",
+  "test_start": "2025-01-01",
+  "test_end": "2025-12-31",
+  "train_class_0": 8357,
+  "train_class_1": 3823,
+  "class_weights": [
+    0.7287304056479598,
+    1.5929897985874968
+  ],
+  "num_features": 10,
+  "batch_size": 32,
+  "random_seed": 42
+}

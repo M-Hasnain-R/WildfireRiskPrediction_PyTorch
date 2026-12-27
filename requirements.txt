@@ -1,0 +1,9 @@
+requests
+pandas
+numpy
+python-dotenv
+scikit-learn
+matplotlib
+streamlit
+torch
+mlflow

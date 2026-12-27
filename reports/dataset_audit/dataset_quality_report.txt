@@ -1,0 +1,115 @@
+CALIFORNIA FIRE-WEATHER DATASET QUALITY AUDIT
+============================================================
+Input file: D:\UET\3RD sEms\P4AI\Project_3\WildfireRiskPrediction_PyTorch\data\processed\fire_weather_dataset_2023_2025.csv
+Rows: 21,920
+Grid cells: 20
+Unique dates: 1,096 (expected 1,096)
+Date range: 2023-01-01 00:00:00 to 2025-12-31 00:00:00
+
+CLASS BALANCE
+------------------------------------------------------------
+Fire-detection days (1): 7,087 (32.33%)
+No-detection days (0): 14,833 (67.67%)
+Other/invalid labels: 0
+Note: label 0 means no FIRMS detection recorded in that cell/date, not proof of no fire.
+
+DATA QUALITY
+------------------------------------------------------------
+Duplicate grid/date rows: 0
+Rows with any missing model feature: 0
+Invalid/non-binary target rows: 0
+Missing values by required column:
+  date: 0
+  grid_id: 0
+  fire_detected: 0
+  grid_lat: 0
+  grid_lon: 0
+  temperature_2m_mean: 0
+  temperature_2m_max: 0
+  relative_humidity_2m_mean: 0
+  wind_speed_10m_mean: 0
+  wind_speed_10m_max: 0
+  precipitation_sum: 0
+  month: 0
+  day_of_year: 0
+
+DATE COVERAGE PER GRID CELL
+------------------------------------------------------------
+Expected days per cell: 1,096
+Cells with incomplete coverage: 0
+
+YEARLY CLASS DISTRIBUTION
+------------------------------------------------------------
+      rows  positive_days  positive_rate_pct
+year                                        
+2023  7300           2348              32.16
+2024  7320           2400              32.79
+2025  7300           2339              32.04
+
+GRID CELL POSITIVE RATES (TOP 20 BY POSITIVE DAYS)
+------------------------------------------------------------
+                       rows  positive_days  positive_rate_pct
+grid_id                                                      
+lat_34.50_lon_-118.50  1096            799              72.90
+lat_34.50_lon_-117.50  1096            793              72.35
+lat_34.00_lon_-118.00  1096            753              68.70
+lat_38.00_lon_-122.00  1096            703              64.14
+lat_34.00_lon_-117.50  1096            648              59.12
+lat_34.50_lon_-119.00  1096            629              57.39
+lat_39.50_lon_-122.00  1096            523              47.72
+lat_33.50_lon_-117.50  1096            508              46.35
+lat_39.00_lon_-122.00  1096            469              42.79
+lat_34.00_lon_-117.00  1096            226              20.62
+lat_38.00_lon_-120.00  1096            198              18.07
+lat_36.50_lon_-119.00  1096            155              14.14
+lat_37.00_lon_-119.00  1096            155              14.14
+lat_41.50_lon_-123.50  1096            105               9.58
+lat_36.00_lon_-118.50  1096             87               7.94
+lat_40.00_lon_-121.50  1096             83               7.57
+lat_37.00_lon_-118.50  1096             76               6.93
+lat_36.50_lon_-118.50  1096             76               6.93
+lat_40.50_lon_-121.50  1096             54               4.93
+lat_42.00_lon_-124.00  1096             47               4.29
+
+MONTH-OF-YEAR POSITIVE RATES
+------------------------------------------------------------
+      rows  positive_days  positive_rate_pct
+date                                        
+1     1860            439              23.60
+2     1700            417              24.53
+3     1860            440              23.66
+4     1800            585              32.50
+5     1860            492              26.45
+6     1800            594              33.00
+7     1860            591              31.77
+8     1860            809              43.49
+9     1800            723              40.17
+10    1860            887              47.69
+11    1800            626              34.78
+12    1860            484              26.02
+
+MODEL FEATURE SUMMARY
+------------------------------------------------------------
+        grid_lat   grid_lon  temperature_2m_mean  temperature_2m_max  relative_humidity_2m_mean  wind_speed_10m_mean  wind_speed_10m_max  precipitation_sum      month  day_of_year
+count  21920.000  21920.000            21920.000           21920.000                  21920.000            21920.000           21920.000          21920.000  21920.000    21920.000
+mean      37.025   -119.750               12.775              18.352                     53.512               11.384              20.621              2.277      6.522      183.167
+std        2.629      2.089                9.054              10.483                     21.900                6.074               9.088             10.774      3.449      105.465
+min       33.500   -124.000              -21.892             -20.200                      4.208                2.508               4.700              0.000      1.000        1.000
+25%       34.500   -121.625                7.182              11.400                     35.375                7.529              14.500              0.000      4.000       92.000
+50%       36.750   -119.000               13.056              18.400                     52.833                9.671              18.500              0.000      7.000      183.000
+75%       39.125   -118.375               19.438              26.200                     71.208               13.150              24.400              0.000     10.000      274.250
+max       42.000   -117.000               35.842              46.100                     99.750               67.021             106.300            321.400     12.000      366.000
+
+AUTOMATED CHECKS
+------------------------------------------------------------
+PASS: row_count_matches_20_cells_x_1096_days
+PASS: date_range_matches_expected
+PASS: all_20_cells_present
+PASS: no_duplicate_grid_date_rows
+PASS: no_missing_model_feature_rows
+PASS: binary_target_only
+PASS: all_cells_have_complete_date_coverage
+
+MODELLING NOTE
+------------------------------------------------------------
+Grid cells were selected using historical FIRMS detections from 2023-2024. The intended model scope is therefore future detection classification within these selected, historically fire-active grid cells; it is not statewide prediction for every location in California. Keep the final test period chronological and do not randomly mix dates across train/validation/test.
