@@ -201,5 +201,9 @@ Author
 Muhammad Hasnain Raza
 GitHub: @M-Hasnain-R
 
+## Windows installation tip
+If installing torch fails because the file path is too long, create the virtual environment in a short folder, for example `C:\venvs\pt`.
+
+
 
 
