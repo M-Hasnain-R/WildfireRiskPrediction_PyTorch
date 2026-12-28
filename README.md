@@ -7,7 +7,7 @@ Repository
 - Local dashboard command: streamlit run src/dashboard/app.py
 Project scope
 - Study area: California, USA.
-- Historical period: 2023-01-01 through 2025-12-31.
+- Historical period: 2023-01-01 through 2025-12-31.        
 - Fire data: NASA FIRMS VIIRS Suomi-NPP Standard Processing (VIIRS_SNPP_SP).
 - Weather data: Open-Meteo Historical Forecast API for training and Open-Meteo Forecast API for live predictions.
 - Spatial approach: A California boundary polygon is applied after downloading data within an approximate bounding box. Up to 20 supported grid cells are selected.
