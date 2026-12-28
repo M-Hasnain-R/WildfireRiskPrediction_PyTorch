@@ -4,7 +4,7 @@ Important limitation: The model estimates whether a NASA FIRMS detection label m
 
 Repository
 - GitHub: https://github.com/M-Hasnain-R/WildfireRiskPrediction_PyTorch
-- Local dashboard command: streamlit run src/dashboard/app.py
+- Local dashboard command: streamlit run src/dashboard/app.py      
 Project scope
 - Study area: California, USA.
 - Historical period: 2023-01-01 through 2025-12-31.        
@@ -200,3 +200,6 @@ Data sources
 Author
 Muhammad Hasnain Raza
 GitHub: @M-Hasnain-R
+
+
+
