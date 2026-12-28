@@ -203,13 +203,5 @@ GitHub: @M-Hasnain-R
 
 ## Windows installation tip
 If installing torch fails because the file path is too long, create the virtual environment in a short folder, for example `C:\venvs\pt`.
-Group Project — Programming for AI, 3rd Semester Group Name : "SyNtaX_ErRor"
-
-Member 1: [Muhammad Hasnain Raza (2025-AI-417)]
-Member 2: [Urooj Iftikhar (2025-AI-386)]
-Member 3: [Amrat Zaib (2025-AI-378)]
-Member 4: [Muhammad Arslan Razzaq (2025-AI-389)]
-
-
 
 
